@@ -1,0 +1,23 @@
+= Hello, Documentation!
+:description: A public all-purpose documentation repository with knowledge regarding Simplified Coding operations.
+:keywords: simplified-coding, documentation, home
+:docrole: home
+Marios Mitsios <marios@simplifiedcoding.org>; Simplified Coding <main@simplifiedcoding.org>
+v0.1, 2026-04-27: Initial Documentation
+
+Hello World!
+
+== Example Admonition
+
+[IMPORTANT]
+.Optional Title
+====
+Use an example block to create an admonition that contains complex content, such as (but not limited to):
+
+* Lists
+* Multiple paragraphs
+* Source code
+* Images
+====
+
+include::partial$footer.adoc[]

@@ -1,0 +1,4 @@
+* xref:hello.adoc[]
+* Νομικά / Legal
+** xref:sc-legal:ROOT:index.el.adoc[Αρχική]
+** xref:sc-legal:ROOT:index.en.adoc[Home]

@@ -1,0 +1,28 @@
+---
+
+[%hardbreaks]
+[.small]#*Τελευτάια Τροποποίηση:* {revdate} ({revnumber} - {revremark})#
+ifdef::author_1[]
+
+* [.small]#{author_1} ({email_1})#
+endif::[]
+ifdef::author_2[]
+
+* [.small]#{author_2} ({email_2})#
+endif::[]
+ifdef::author_3[]
+
+* [.small]#{author_3} ({email_3})#
+endif::[]
+ifdef::author_4[]
+
+* [.small]#{author_4} ({email_4})#
+endif::[]
+ifdef::author_5[]
+
+* [.small]#{author_5} ({email_5})#
+endif::[]
+ifdef::author_6[]
+
+* [.small]#{author_6} ({email_6})#
+endif::[]

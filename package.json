@@ -1,0 +1,18 @@
+{
+  "name": "simplified-coding-docs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-only",
+  "packageManager": "pnpm@10.32.1",
+  "private": true,
+  "devDependencies": {
+    "@antora/cli": "~3.1.14",
+    "@antora/site-generator": "~3.1.14"
+  }
+}

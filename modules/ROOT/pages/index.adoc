@@ -1,0 +1,21 @@
+= Documentation
+:description: A public all-purpose documentation repository with knowledge regarding Simplified Coding operations.
+:keywords: simplified-coding, documentation, home
+:docrole: home
+Simplified Coding <main@simplifiedcoding.org>; Marios Mitsios <marios@simplifiedcoding.org>
+v0.1, 2026-04-28: Initial Documentation Creation
+
+Hello World!
+
+[IMPORTANT]
+.Optional Title
+====
+Use an example block to create an admonition that contains complex content, such as (but not limited to):
+
+* Lists
+* Multiple paragraphs
+* Source code
+* Images
+====
+
+include::partial$footer.adoc[]
